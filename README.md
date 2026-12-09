@@ -14,7 +14,7 @@
 
 
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 [![Awesome](https://awesome.re)](https://github.com)
 
@@ -26,7 +26,7 @@
 
 [![License: MIT](https://shields.io)](LICENSE)
 
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 
 
@@ -178,3 +178,20 @@ Below is a detailed comparison of commercial SaaS and hosted platforms for Busin
 | **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** | [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) | Java, Groovy · Apache-2.0 | Enterprise-grade open-source ERP suite from the Apache Software Foundation for accounting, manufacturing, and e-commerce. |
 | **[iDempiere](https://github.com/idempiere/idempiere)** | [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers) | Java, OSGi, PostgreSQL · GPL-2.0 | OSGi-powered open-source ERP, CRM, and supply chain management platform forked from ADempiere. |
 | **[Metasfresh](https://github.com/metasfresh/metasfresh)** | [![GitHub stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers) | Java, React, PostgreSQL · GPL-2.0 | Fast, agile open-source ERP designed for SMEs with strong logistics,edi, and wholesale distribution features. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Management-ERP&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Management-ERP&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+🙏 Thank you for exploring **Awesome Business Management & ERP**! If you found this directory helpful, please consider:
+
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new ERP tools or updates
+- 📢 **Sharing** it with your team and network
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
