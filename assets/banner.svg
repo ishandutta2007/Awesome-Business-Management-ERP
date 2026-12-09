@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Business Management and ERP Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c36"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (kept behind text) -->
+  <circle cx="220" cy="90" r="150" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="170" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;200;230" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Data Flow Lines (kept in lower/side areas) -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M 60 270 Q 300 235 600 268 T 1140 260">
+      <animate attributeName="stroke-opacity" values="0.15;0.4;0.15" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 55 Q 350 30 650 52 T 1140 45" stroke="#818cf8">
+      <animate attributeName="stroke-opacity" values="0.12;0.35;0.12" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Decorative Pills at Bottom (never overlapping title/subtitle) -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <g transform="translate(240, 250)">
+      <rect width="110" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="55" y="18" fill="#e2e8f0" text-anchor="middle">Cloud ERP</text>
+      <animateTransform attributeName="transform" type="translate" values="240,250;240,245;240,250" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(375, 250)">
+      <rect width="125" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="62.5" y="18" fill="#e2e8f0" text-anchor="middle">General Ledger</text>
+      <animateTransform attributeName="transform" type="translate" values="375,250;375,245;375,250" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(525, 250)">
+      <rect width="145" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="72.5" y="18" fill="#e2e8f0" text-anchor="middle">Supply Chain &amp; MRP</text>
+      <animateTransform attributeName="transform" type="translate" values="525,250;525,245;525,250" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(695, 250)">
+      <rect width="125" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="62.5" y="18" fill="#e2e8f0" text-anchor="middle">Open-Source</text>
+      <animateTransform attributeName="transform" type="translate" values="695,250;695,245;695,250" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(845, 250)">
+      <rect width="115" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="57.5" y="18" fill="#e2e8f0" text-anchor="middle">Multi-Entity</text>
+      <animateTransform attributeName="transform" type="translate" values="845,250;845,245;845,250" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (rendered last so always on top) -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="132" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Business Management &amp; ERP
+    </text>
+    <rect x="420" y="152" width="360" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="190" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated Directory of Cloud ERP, SMB Accounting &amp; Open-Source Enterprise Suites
+    </text>
+  </g>
+</svg>
